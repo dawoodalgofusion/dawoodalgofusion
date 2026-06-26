@@ -1,45 +1,34 @@
-```markdown
-<h1 align="center">Hi 👋, I'm Shaik Dawood</h1>
+# Hi, I'm Shaik Dawood 👋
 
-<p align="center">
-Software Engineer at <strong>Algofusion Technologies</strong>
-</p>
+Software Engineer at **Algofusion Technologies**, specializing in Flutter mobile application development.
 
----
+Currently working on **RacerStation**, an enterprise mobile application focused on delivering reliable, scalable, and user-friendly experiences.
 
-## 👨‍💻 About Me
+## About Me
 
-- 💼 Software Engineer at **Algofusion Technologies**
-- 📱 Flutter Mobile Application Developer
-- 🚀 Currently developing **RacerStation**, an enterprise mobile application
-- 💡 Passionate about building clean, scalable, and user-friendly mobile applications
-- 🌱 Continuously learning and improving my software engineering skills
+* Software Engineer at Algofusion Technologies
+* Flutter Mobile Application Developer
+* Building cross-platform mobile applications with Flutter & Dart
+* Passionate about clean architecture, maintainable code, and modern mobile UI
+* Continuously learning and improving as a software engineer
 
----
+## Tech Stack
 
-## 🛠️ Tech Stack
+* Flutter
+* Dart
+* Git
+* GitHub
+* Android Studio
+* Visual Studio Code
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,git,github,vscode,androidstudio" />
-</p>
+## Current Focus
 
----
-
-## 📱 Current Project
-
-**RacerStation**
-
-Enterprise Flutter mobile application focused on delivering reliable, scalable, and intuitive user experiences.
+* Flutter Mobile Development
+* Enterprise Mobile Applications
+* Mobile UI/UX
+* Performance Optimization
+* API Integration
 
 ---
 
-## 📫 Contact
-
-- 💼 Software Engineer @ Algofusion Technologies
-
----
-
-<p align="center">
-Building reliable mobile applications with Flutter.
-</p>
-```
+**Building high-quality mobile applications with Flutter.**
